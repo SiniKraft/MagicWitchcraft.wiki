@@ -11,4 +11,6 @@ On the background, you can see a small tower, the **mysterious tower**. It can s
 **Mining wood** is the easiest way to get mysterious orbs but you can also mine mysterious orb ore in this dimension.  
 ### You need to buid the **mysterious extractor** to :  
 * Convert mysterious wood into mysterious orb  
-* Convert mysterious orbs into the main mod item : **The magical orb** !
+* Convert mysterious orbs into the main mod item : **The magical orb** !  
+
+**[Next page - Magical things](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-things#magical-things)** :arrow_right:  
