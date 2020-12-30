@@ -8,3 +8,4 @@ _I highly recommend [jei](https://www.curseforge.com/minecraft/mc-mods/jei) to v
 Summary :
 * [To start](https://github.com/SiniKraft/MagicWitchcraft/wiki/To-start#to-start-)  
 * [Magical things](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-things#magical-things)  
+* [Machines](https://github.com/SiniKraft/MagicWitchcraft/wiki/Machines#machines)  
