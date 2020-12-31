@@ -23,3 +23,4 @@ They can be used in a magical compressor to make magical orbs.
 The **magical helmet** removes fall damage and set speed effect when you are on slime blocks.  
 ### Magical bottle  
 The **magical bottle** is used to store **spectral fire** and **magical sap**.  
+**[Next page - Machines  ➔](https://github.com/SiniKraft/MagicWitchcraft/wiki/Machines#machines)**
