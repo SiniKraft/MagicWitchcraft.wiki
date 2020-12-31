@@ -33,3 +33,4 @@ The **solar panel** is used to transform **energy crystal empty** into **charged
 ### Teleporter  
 The **teleporter** can teleport you on a position defined by a **teleporter beacon**.  
 > **NOTE** : The teleporter **will not** teleport you if ther is no teleporter beacon at the location.  
+[Next page - Items mechanisms  ➔](https://github.com/SiniKraft/MagicWitchcraft/wiki/Items-mechanisms#items-mechanisms)
