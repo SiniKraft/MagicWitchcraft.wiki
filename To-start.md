@@ -13,4 +13,4 @@ On the background, you can see a small tower, the **mysterious tower**. It can s
 * Convert mysterious wood into mysterious orb  
 * Convert mysterious orbs into the main mod item : **The magical orb** !  
 
-**[Next page - Magical things](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-things#magical-things)** :arrow_right:  
+**[Next page - Magical things  ➔](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-things#magical-things)**  
