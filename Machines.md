@@ -16,10 +16,20 @@ The **spectral power infuser** is used to make some useful items:
 * **Solid troll water**  
 * **Float boots**  
 * **solid magical sap**  
-
 The recipes are in the GUI.  
 ### Right clicker  
 The **right clicker** has a gui with "call" buttons.  
 When the buttons are clicked, they right click on the block location which is saved  
-> Note : When you click on "save", it will erase saved data. To check if data is correct, sneak right-click on the bloc.  
+> **Note** : When you click on "save", it will erase saved data. To check if data is correct, sneak right-click on the bloc.  
 > You can only right click a block in a "reachable" distance.  
+### Sap extractor  
+The **sap extractor** is used to extract sap from magical wood, in magical dimension.  
+Place it in front of a log and right click with a magical bottle on it.  
+If it worked, the magical log is now dead log.  
+### Energy crystal charger  
+The **energy crystal charger** is used to recharge **recheargeable energy crystal**.  
+### Solar panel  
+The **solar panel** is used to transform **energy crystal empty** into **charged energy crystal**.  
+### Teleporter  
+The **teleporter** can teleport you on a position defined by a **teleporter beacon**.  
+> **NOTE** : The teleporter **will not** teleport you if ther is no teleporter beacon at the location.  
