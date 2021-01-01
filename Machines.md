@@ -16,6 +16,7 @@ The **spectral power infuser** is used to make some useful items:
 * **Solid troll water**  
 * **Float boots**  
 * **solid magical sap**  
+
 The recipes are in the GUI.  
 ### Right clicker  
 The **right clicker** has a gui with "call" buttons.  
