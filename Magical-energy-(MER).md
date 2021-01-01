@@ -6,6 +6,6 @@ Then place a **magical energy dumper** under the **magical energy generator** an
 You can move energy **downward**, but **not upward**, so make sure your generator is **high**.  
 ## Here are some of working examples :  
 ![Working examples](https://i.ibb.co/vwvTjFY/working-examples.png)  
-In this case, all **magical energy cubes** will receive energy.  
+_In this case, all **magical energy cubes** will receive energy._  
 ## Here are some examples that _don't_ work :  
 ![Not working examples](https://i.ibb.co/8xByFKK/not-working-examples.png)  
