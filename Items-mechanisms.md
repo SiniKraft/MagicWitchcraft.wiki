@@ -26,3 +26,5 @@ The **highlighter** is a tool which makes all entities glowing for **30s** in a 
 It has a **45s** cooldown including the **30s** of glowing effect.  
 ### Spectral hammer  
 The **spectral hammer** is a multi tool which mines 5 * 5 box of blocks.  
+  
+**[Next page - Magical energy (MER) ➔](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-energy-(MER)#magical-energy-mer)**  
