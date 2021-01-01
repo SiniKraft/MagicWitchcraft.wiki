@@ -9,3 +9,4 @@ Summary :
 * [To start](https://github.com/SiniKraft/MagicWitchcraft/wiki/To-start#to-start-)  
 * [Magical things](https://github.com/SiniKraft/MagicWitchcraft/wiki/Magical-things#magical-things)  
 * [Machines](https://github.com/SiniKraft/MagicWitchcraft/wiki/Machines#machines)  
+* [Items mechanisms](https://github.com/SiniKraft/MagicWitchcraft/wiki/Items-mechanisms#items-mechanisms)
