@@ -4,7 +4,7 @@ Here are some of the items you can find in the mod.
 The **chunk analyser** is an item which analyse a 16 * 16 * 256 box (a chunk) based on the right clicked block location.
 > **Note** : I advise you to see your latest.log file if you're looking for a block.  
 ### Float boots
-When active, **float boots** make you walk on **water**, lava, **magical lava**, and **troll water**.  
+When active, **float boots** make you walk on **water**, **lava**, **magical lava**, and **troll water**.  
 You can enable/disable float boots with a key bind, and and keep you from drowning.  
 ### Mega ender pearl  
 The **mega ender pearl** need a **cystal energy charged** to work and **SOMETIME IT MAKES YOUR GAME CRASHES !**
