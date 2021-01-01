@@ -1,6 +1,6 @@
 # Machines  
 ### Auto block remover  
-The **auto block remover** removes block in front of him if it is redstone on.  
+The **auto block remover** removes block in front of it if it is redstone on.  
 You need to put a tool into it and it will use it.
 If you put a **storage module** into it,  
 the auto block remover will store the block destroyed instead of droping it.  
